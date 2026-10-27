@@ -3,6 +3,8 @@ layout: default
 title: Publications
 permalink: /publications
 ---
+You can also check out my [Google Scholar](https://scholar.google.com/citations?user=gGZTruEAAAAJ&hl=en) or [DBLP](https://dblp.org/pid/328/4449.html) profiles. 
+
 * **Compressed Post-Quantum Silent OT from Isogenies.**   
 with Pouria Fallahpour, and Arthur Herlédan Le Merdy.   
 SCN 2026. [\[eprint\]](https://eprint.iacr.org/2026/1444)    
