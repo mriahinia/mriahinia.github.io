@@ -4,6 +4,12 @@ title: Talks
 permalink: /talks
 ---
 ### 2026
+* **Séminaire ECO, Montpellier, France**   
+(Post-Quantum) Pseudorandom Correlation Functions for Oblivious Transfer: A Constrained-PRF Approach.  
+
+* **Séminaire ALMASTY, LIP6 - Sorbonne Université, Paris, France**   
+(Post-Quantum) Pseudorandom Correlation Functions for Oblivious Transfer: A Constrained-PRF Approach.  
+
 * **COSIC Seminar, COSIC, KU Leuven - Leuven, Belgium**   
 (Post-Quantum) Pseudorandom Correlation Functions for Oblivious Transfer: A Constrained-PRF Approach. [\[recording\]](https://www.youtube.com/watch?v=j9f4vXtLWbc&list=PLiHaXFHjrqYdVELV8V0GK814lL9LCP-1F&index=8)   
 
