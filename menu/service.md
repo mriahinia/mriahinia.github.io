@@ -20,4 +20,4 @@ More coming soon!
 
 ### Reviewing
 - I served on the program committee of ASIACRYPT 2026. 
-- I have reviewed papers for DCC, CRYPTO 2026/2025/2023, EUROCRYPT 2026/2025/2024, PKC 2024/2023, and ASIACRYPT 2022.  
+- I have reviewed papers for ASIACRYPT 2022, CRYPTO 2026/2025/2023, DCC, EUROCRYPT 2027/2026/2025/2024, FC 2027, and PKC 2024/2023.  
