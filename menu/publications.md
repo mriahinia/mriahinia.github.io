@@ -44,9 +44,8 @@ SCN 2022. [\[eprint\]](https://eprint.iacr.org/2022/1733)
 with Shweta Agrawal, Kaartik Bhushan and Geoffroy Couteau.
 [\[eprint\]](https://eprint.iacr.org/2026/3065)   
 
-* **Amplifying Randomized Encodings & Applications**  
-with Pouria Fallahpour, Alex B. Grilo, and Garazi Muguruza.
-[\[eprint\]](https://eprint.iacr.org/2025/778)
+* **One-Way Functions from Imperfect Obfuscation and Weak Randomized Encodings.**  
+with Pouria Fallahpour, Alex B. Grilo, and Garazi Muguruza.  
 
 ### Thesis  
 * **Constrained Pseudorandom Functions : New Constructions and Connections with Secure Computation.**  
